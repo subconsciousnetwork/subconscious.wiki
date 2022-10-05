@@ -1,0 +1,1 @@
+Idea: create prompt template notes that invite the user to customize and make their own.
