@@ -213,7 +213,7 @@
   - [[prompt/zettelkasten]]
   - [[prompt/story]]
   - [[prompt/rpg]]
-  - [[nature analogy]]
+  - [[prompt/nature]]
 
 ## Other ideas
 
