@@ -8,3 +8,4 @@ Crafting what? Ideas...
 - Note plus pieces of other notes
 - Note plus topics?
 
+[[Subconscious/Geists]]
