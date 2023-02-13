@@ -1,9 +1,6 @@
 ## Swift
 
-- Learn Swift in Y Minutes https://learnxinyminutes.com/docs/swift/
-
-Unique language features:
-
+- **Start here**: Learn Swift in Y Minutes https://learnxinyminutes.com/docs/swift/
 - var is mutable, let is immutable.
   - If you let-bind a value type, all of its properties are immutable
 - Switch statement (like Rust's match) https://docs.swift.org/swift-book/LanguageGuide/ControlFlow.html#ID127
