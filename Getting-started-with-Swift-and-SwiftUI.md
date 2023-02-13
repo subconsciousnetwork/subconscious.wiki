@@ -45,6 +45,7 @@
 Swift's Reactive Signals framework. You can think of this as a stream. SwiftUI uses Combine under the hood to signal when `@ObservableObject` `@Published` mutate (and thus when views need recalculation. We also use Combine to model side-effects in ObservableStore.
 
 - https://developer.apple.com/documentation/combine
+- https://developer.apple.com/documentation/combine/receiving-and-handling-events-with-combine
 - https://www.swiftbysundell.com/basics/combine/
 
 ## ObservableStore
