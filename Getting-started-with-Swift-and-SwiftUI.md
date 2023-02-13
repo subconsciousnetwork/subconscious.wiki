@@ -22,6 +22,15 @@
 ## SwiftUI
 
 - **Start here** (40min): this excellent tutorial walks you through all of the essentials of SwiftUI https://developer.apple.com/tutorials/swiftui/creating-and-combining-views
+- Layout is done mostly through `HStack`, `VStack` and `Spacer()`. You can think of SwiftUI's layout model as similar to Flexbox on the web. https://developer.apple.com/documentation/swiftui/building-layouts-with-stack-views
+- View State
+    - `@State` is a source of truth for simple state, such as a string https://developer.apple.com/documentation/swiftui/state
+    - `@Binding` is a getter/setter for a source of truth that lives somewhere else. Many SwiftUI APIs use bindings, so you'll want to get familiar with them. https://developer.apple.com/documentation/swiftui/binding
+    - `@ObservableObject` is a source of truth for more complex states (models). ObservableStore, our Our Redux-like library is an ObservableObject https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+- Walk through the code of ObservableStore https://github.com/subconsciousnetwork/ObservableStore/blob/main/Sources/ObservableStore/ObservableStore.swift
+    - What did you learn?
+    - What questions did you have?
+    - What surprised you?
 
 ## More Resources
 
