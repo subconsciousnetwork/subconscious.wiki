@@ -22,15 +22,41 @@
 ## SwiftUI
 
 - **Start here** (40min): this excellent tutorial walks you through all of the essentials of SwiftUI https://developer.apple.com/tutorials/swiftui/creating-and-combining-views
+- Views https://developer.apple.com/documentation/swiftui/view
 - Layout is done mostly through `HStack`, `VStack` and `Spacer()`. You can think of SwiftUI's layout model as similar to Flexbox on the web. https://developer.apple.com/documentation/swiftui/building-layouts-with-stack-views
 - View State
     - `@State` is a source of truth for simple state, such as a string https://developer.apple.com/documentation/swiftui/state
     - `@Binding` is a getter/setter for a source of truth that lives somewhere else. Many SwiftUI APIs use bindings, so you'll want to get familiar with them. https://developer.apple.com/documentation/swiftui/binding
-    - `@ObservableObject` is a source of truth for more complex states (models). ObservableStore, our Our Redux-like library is an ObservableObject https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+    - `@StateObject` / `@ObservableObject` is a source of truth for more complex states (models). ObservableStore, our Our Redux-like library is an ObservableObject https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+- View lifetime
+    - This video talks through view lifecyles https://developer.apple.com/videos/play/wwdc2021/10022/
+    - Views are very cheap. You can think of them as a virtual DOM. They are recreated and thrown away all the time.
+        - I think there _is_ some kind of persistent DOM-like thing behind the curtain that Apple's framework manages on our behalf. We never interact with it. We just hand it the view tree we want to see, and SwiftUI figures out how to render it.
+    - The `body` property of a view is only recalculated when the properties of that particular view actually change.
+    - The lifetime of a view is the lifetime of its ID, NOT the lifetime of the struct.
+        - You can assign an explicit ID to a view via the `.id()` method, but you almost never have to. SwiftUI will generally synthesize one via the view's placement in the view tree.
+        - DON'T implement a view's `init`
+        - DON'T rely on the struct's lifetime.
+    - SwiftUI makes sure that state like `@State` and `@StateObject` lives for the entire lifetime of the view ID. In other words, these states outlive the individual view lifetime. Views instances can be trashed and rebuilt, but the state instance remains the same between them.
+    - There are lifecycle events like `onAppear` that are exposed via methods https://www.swiftbysundell.com/articles/the-lifecycle-and-semantics-of-a-swiftui-view/
 - Walk through the code of ObservableStore https://github.com/subconsciousnetwork/ObservableStore/blob/main/Sources/ObservableStore/ObservableStore.swift
     - What did you learn?
     - What questions did you have?
     - What surprised you?
+
+## Subconscious app structure
+
+Subconscious uses [ObservableStore](https://github.com/subconsciousnetwork/ObservableStore/) to manage app state. The app has a single shared store for all shared state. Additionally, the app is divided into major views, each of which has its own local store.
+
+- `Store<AppModel>` contains all shared state for the app, such as database state.
+- `Store<NotebookModel>` manages state for the notes tab of the app
+- `Store<DetailModel>` manages state for the detail view/editor. Each note in the navigation stack has its own instance.
+
+In general, each major tab of the app will have its own local store. This is because in iOS tabs do not interact with each other and share minimal state, making them essentially like mini-apps.
+
+Additionally, the editor (detail) manages its own internal state since this is one of the more complex parts of the app, and the state is invalidated with every keystroke. Isolating the editor this way is a big performance boost, since the other parts of the view tree do not get touched.
+
+Other than that we avoid proliferating stores. The ideal is one source of truth per tab, plus one shared store for "meta" stuff.
 
 ## More Resources
 
