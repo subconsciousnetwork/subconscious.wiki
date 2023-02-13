@@ -39,12 +39,22 @@
         - DON'T rely on the struct's lifetime.
     - SwiftUI makes sure that state like `@State` and `@StateObject` lives for the entire lifetime of the view ID. In other words, these states outlive the individual view lifetime. Views instances can be trashed and rebuilt, but the state instance remains the same between them.
     - There are lifecycle events like `onAppear` that are exposed via methods https://www.swiftbysundell.com/articles/the-lifecycle-and-semantics-of-a-swiftui-view/
+
+## Combine
+
+Swift's Reactive Signals framework. You can think of this as a stream. SwiftUI uses Combine under the hood to signal when `@ObservableObject` `@Published` mutate (and thus when views need recalculation. We also use Combine to model side-effects in ObservableStore.
+
+- https://developer.apple.com/documentation/combine
+- https://www.swiftbysundell.com/basics/combine/
+
+## ObservableStore
+
 - Walk through the code of ObservableStore https://github.com/subconsciousnetwork/ObservableStore/blob/main/Sources/ObservableStore/ObservableStore.swift
     - What did you learn?
     - What questions did you have?
     - What surprised you?
 
-## Subconscious app structure
+## Subconscious App Structure
 
 Subconscious uses [ObservableStore](https://github.com/subconsciousnetwork/ObservableStore/) to manage app state. The app has a single shared store for all shared state. Additionally, the app is divided into major views, each of which has its own local store.
 
