@@ -49,6 +49,18 @@ Swift's Reactive Signals framework. You can think of this as a stream. SwiftUI u
 
 ## ObservableStore
 
+Nearly all of the work you do will be with ObservableStore. It's an Elm/Redux-like store that handles deterministic state changes, as well as managing side-effects such as HTTP requests.
+
+TLDR:
+
+- A Store is an ObservableObject
+- It deterministically updates state through Actions (messages) passed to its `.send()` method.
+    - You can't update its state directly, only through messages. Same messages in same order = same state.
+- Store requires a model struct that conforms to `ModelProtocol`. Conformance means implementing a static `update` function on the model type. This function describes how to take a model and and action, and produce a new model (plus any side-effects).
+
+Going deeper:
+
+- Read through the ObservableStore README https://github.com/subconsciousnetwork/ObservableStore
 - Walk through the code of ObservableStore https://github.com/subconsciousnetwork/ObservableStore/blob/main/Sources/ObservableStore/ObservableStore.swift
     - What did you learn?
     - What questions did you have?
