@@ -37,7 +37,7 @@
         - You can assign an explicit ID to a view via the `.id()` method, but you almost never have to. SwiftUI will generally synthesize one via the view's placement in the view tree.
         - DON'T implement a view's `init`
         - DON'T rely on the struct's lifetime.
-    - SwiftUI makes sure that state like `@State` and `@StateObject` lives for the entire lifetime of the view ID. In other words, these states outlive the individual view lifetime. Views instances can be trashed and rebuilt, but the state instance remains the same between them.
+    - SwiftUI makes sure that state like `@State` and `@StateObject` lives for the entire lifetime of the view ID. In other words, these states outlive the individual view struct instance lifetimes. View instances can be trashed and rebuilt, but the state instance remains the same between them.
     - There are lifecycle events like `onAppear` that are exposed via methods https://www.swiftbysundell.com/articles/the-lifecycle-and-semantics-of-a-swiftui-view/
 
 ## Combine
