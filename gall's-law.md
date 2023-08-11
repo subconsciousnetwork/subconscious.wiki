@@ -1,3 +1,0 @@
-> A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work.
-
-> If we can make something decentralised, out of control, and of great simplicity, we must be prepared to be astonished at whatever might grow out of that new medium. (Tim Berners-Lee https://www.w3.org/1998/02/Potential.html)
