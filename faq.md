@@ -1,4 +1,4 @@
-# Subconscious FAQ
+# Subconscious Beta FAQ
 
 ## What's in Subconscious Beta?
 
