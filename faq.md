@@ -1,8 +1,6 @@
 # Subconscious FAQ
 
-## What to expect
-
-Features in this beta:
+## What's in Subconscious Beta?
 
 - Basic integration with Noosphere
 - Personal sphere: your sphere is your personal data store on Noosphere. It's secured with your private key, and belongs only to you.
@@ -11,7 +9,7 @@ Features in this beta:
 - Public notes: publish notes publicly to Noosphere for others to follow
 - Follow others to meld minds. Public notes from people you follow will bubble up in your search and related notes.
 
-## What's missing, and what's next
+## What's missing, and what's next?
 
 Subconscious is an early beta. We've closed the loop with Noosphere, but this is just a foundation. Here are some features we're still working on:
 
@@ -21,3 +19,7 @@ Subconscious is an early beta. We've closed the loop with Noosphere, but this is
 - Updates feed: see updates from spheres you follow.
 
 ...And lots more in the pipeline.
+
+## Will my data migrate from Subconscious Alpha?
+
+Yes, when you upgrade via TestFlight, your local notes will be migrated to local drafts. These drafts exist only on your device and are not shared to Noosphere.
