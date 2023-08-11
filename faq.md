@@ -2,11 +2,11 @@
 
 ## What's in Subconscious Beta?
 
-- Basic integration with Noosphere
+- Basic integration with [Noosphere protocol](https://subconscious.substack.com/p/noosphere-a-protocol-for-thought).
 - Personal sphere: your sphere is your personal data store on Noosphere. It's secured with your private key, and belongs only to you.
 - Related notes: see connections to related ideas underneath each of your notes.
-- Local drafts: these notes are local to your device. Only you can see them. Any old notes from Subconscious Alpha will be converted to drafts
-- Public notes: publish notes publicly to Noosphere for others to follow
+- Local drafts: these notes are local to your device. Only you can see them. Any old notes from Subconscious Alpha will be converted to drafts.
+- Public notes: publish notes publicly to Noosphere for others to follow.
 - Follow others to meld minds. Public notes from people you follow will bubble up in your search and related notes.
 
 ## What's missing, and what's next?
