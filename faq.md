@@ -23,3 +23,17 @@ Subconscious is an early beta. We've closed the loop with Noosphere, but this is
 ## Will my data migrate from Subconscious Alpha?
 
 Yes, when you upgrade via TestFlight, your local notes will be migrated to local drafts. These drafts exist only on your device and are not shared to Noosphere.
+
+## Is it possible to self-host?
+
+Technically yes. All of the infrastructure needed to self-host is open source and developed in the open on Github. And, that infrastructure is designed for a world where networks may peer with each other in arbitrary configurations. But, there is an important caveat:
+
+Subconscious Cloud is isolated for the period of the Beta as we continue to develop features to support a safe and healthy decentralized network. It is technically possible to self-host and create your own network, but your mileage and safety may vary, and you will not be able to peer with Subconscious Cloud. As a consequence, inbound and outbound links will not work across self-hosted networks and Subconscious Cloud for the term of the Beta.
+
+As we develop safety and robustness features in the network infrastructure, we will relax the peering restrictions of Subconscious Cloud. Our goal is to enable users to seamlessly traverse links spanning arbitrary networks.
+
+## Is my data available through IPFS
+
+Technically yes, but the same caveat mentioned in ["Is it possible to self-host?"](#is-it-possible-to-self-host) applies. Subconscious Cloud is isolated for the period of the Beta. Although we syndicate all content to IPFS nodes that we run ourselves, our IPFS nodes are currently isolated from the rest of the internet.
+
+Self-hosting users who can configure their own IPFS node may choose for themselves whether or not to peer with a public network.
