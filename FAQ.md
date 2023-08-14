@@ -32,7 +32,7 @@ Subconscious Cloud is isolated for the period of the Beta as we continue to deve
 
 As we develop safety and robustness features in the network infrastructure, we will relax the peering restrictions of Subconscious Cloud. Our goal is to enable users to seamlessly traverse links spanning arbitrary networks.
 
-## Will my data available through IPFS
+## Will my data be available through IPFS
 
 Technically yes, but the same caveat mentioned in ["Is it possible to self-host?"](#is-it-possible-to-self-host) applies. Subconscious Cloud is isolated for the period of the Beta. Although we syndicate all content to IPFS nodes that we run ourselves, our IPFS nodes are currently isolated from the rest of the internet.
 
