@@ -1,10 +1,12 @@
 1. Checkout [noosphere](https://github.com/subconsciousnetwork/noosphere)
-2. Download `libnoosphere_apple_framework.zip` and place in checkout directory
+2. Download a `LibNoosphere.xcframework` and place in checkout directory
     - From a Github Actions run, e.g. https://github.com/subconsciousnetwork/noosphere/actions/runs/6150808837?pr=623
+        - Github Actions produce a `libnoosphere_apple_framework.zip`. Unzip the contents, containing only `libnoosphere-apple-xcframework.zip`. The `LibNoosphere.xcframework` is inside here.
 3. In your `noosphere` checkout, update `Package.swift` to change `LibNoosphere`'s binaryTarget
-    - remove the `checksum` and `url`
-    - add `"path": "libnoosphere_apple_framework.zip"` or `"path": "LibNoosphere.xcframework"`
-        - if you extracted the .zip you'll have a .xcframework folder
+    - remove the `"checksum"` and `"url"` entries.
+    - add a `"path"` entry to either the zip containing the xcframework, or the xcframework itself:
+        - `"path": "libnoosphere-apple-xcframework.zip"`
+        - `"path": "LibNoosphere.xcframework"`
 4. Remove the remote source for noosphere
     - edit the `project.pbxproj`
 5. Add your local checkout as a local package
