@@ -1,28 +1,30 @@
-# iOS
+# Syncing notes to desktop with orb CLI
 
-1. Open Subconscious
-1. Navigate to Settings
-1. Navigate to Gateway & copy your Gateway URL
+## 1. Copy your sphere info on iOS
 
-![image](https://github.com/subconsciousnetwork/subconscious/assets/5009316/b8682b6e-0b5a-4926-b500-85cc70d4f52a)
+- Open Subconscious
+- Navigate to Settings
+- Navigate to Gateway & copy your Gateway URL
 
-1. Navigate to Settings -> Sphere and copy your `DID`
+<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b8682b6e-0b5a-4926-b500-85cc70d4f52a">
 
-![image](https://github.com/subconsciousnetwork/subconscious/assets/5009316/b84cecfd-1095-4513-80a7-12703708b03c)
+- Navigate to Settings -> Sphere and copy your `DID`
 
-1. Within Settings -> Sphere navigate to Authorization
+<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b84cecfd-1095-4513-80a7-12703708b03c">
+
+- Within Settings -> Sphere navigate to Authorization
 
 Before we can authorize a new client, we have to prepare it.
 
-# PC
+## 2. Set up orb on your desktop
 
-1. Clone `noosphere` from https://github.com/subconsciousnetwork/noosphere/
-1. Install Rust tooling
-1. Build the `orb` with `cargo install --path rust/noosphere-cli`
-1. Create a folder to hold the sphere `mkdir sphere && cd sphere`
-1. Create a new key `orb key create my-key` (the name can be anything you like, but must match later)
+- Clone `noosphere` from https://github.com/subconsciousnetwork/noosphere/
+- Install Rust tooling
+- Build the `orb` with `cargo install --path rust/noosphere-cli`
+- Create a folder to hold the sphere `mkdir sphere && cd sphere`
+- Create a new key `orb key create my-key` (the name can be anything you like, but must match later)
 
-# Sync
+## 3. Sync notes to your desktop
 
 Run `orb sphere join --local-key my-key --gateway-url <YOUR GATEWAY URL> <YOUR DID>`
 
