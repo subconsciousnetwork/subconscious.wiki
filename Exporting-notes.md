@@ -46,11 +46,11 @@ Type or paste the code here and press enter:
 
 Copy the local key's DID from above and paste it into the `DID` field of the Authorization form on iOS, supply a name for the authorization.
 
-![image](https://github.com/subconsciousnetwork/subconscious/assets/5009316/2fbff349-9734-45cc-9349-df99aa0dd5e5)
+<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/2fbff349-9734-45cc-9349-df99aa0dd5e5">
 
 Submit the form and you will receive an `authorization` which you can copy / share.
 
-![image](https://github.com/subconsciousnetwork/subconscious/assets/5009316/b5713e6d-8caf-4b4a-94e3-65aefa66856b)
+<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b5713e6d-8caf-4b4a-94e3-65aefa66856b">
 
 Back on your computer, paste this authorization into the (still waiting) orb command.
 
