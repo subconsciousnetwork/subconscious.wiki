@@ -1,6 +1,16 @@
-# Syncing notes to desktop with orb CLI
+## Copying notes from iOS
 
-## 1. Copy your sphere info on iOS
+**Difficulty level**: Beginner
+
+This approach takes your notes off of the Noosphere protocol and saves a copy to your local iOS file system instead. From there, you can copy your notes by syncing them, or by moving them to iCloud drive with the files app.
+
+## Syncing notes to desktop with orb CLI
+
+**Difficulty level**: Developer
+
+This approach takes a bit of setup and requires some software development experience, it but allows for two-way syncing between the app and your laptop.
+
+### 1. Copy your sphere info on iOS
 
 - Open Subconscious
 - Navigate to Settings
@@ -16,7 +26,7 @@
 
 Before we can authorize a new client, we have to prepare it.
 
-## 2. Set up orb on your desktop
+### 2. Set up orb on your desktop
 
 - Clone `noosphere` from https://github.com/subconsciousnetwork/noosphere/
 - Install Rust tooling
@@ -24,7 +34,7 @@ Before we can authorize a new client, we have to prepare it.
 - Create a folder to hold the sphere `mkdir sphere && cd sphere`
 - Create a new key `orb key create my-key` (the name can be anything you like, but must match later)
 
-## 3. Sync notes to your desktop
+### 3. Sync notes to your desktop
 
 Run `orb sphere join --local-key my-key --gateway-url <YOUR GATEWAY URL> <YOUR DID>`
 
