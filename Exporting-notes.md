@@ -8,18 +8,26 @@
 
 ### 1. Find public notes
 
-A small indicator appears next to notes:
+- A small icon indicates whether a note is **Public** or a **Draft** (saved on the local file system)
+  - **Public** notes have a circular network icon
+  - **Draft** notes have an empty circle icon
+- For example, the first note below is a **Draft**, the second one is **Public**
 
-- Public notes have a circular network icon
-- Draft notes have an empty circle icon
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/0ffe9dc9-c562-4639-b1dc-223fece0c855"></p>
 
-### 2. Convert public note to a local draft
+- To export a note to the file system, we must convert it to a **Draft**
+- Find the note you want to export and tap on it...
 
-Open the note you want to export. At the top of the note, you'll see a toolbar with the note's address. Tap the toolbar, and a sheet will appear.
+### 2. Convert note to local draft
 
-<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/2ecf4f0c-6e04-45c8-8a0e-b88b3a45fb1d">
+- Open the note you want to export.
+- At the top of the note, you'll see a toolbar with the note's address. Tap it.
 
-<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/8cd223b5-7d76-4188-b229-8726b576438f">
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/2ecf4f0c-6e04-45c8-8a0e-b88b3a45fb1d"></p>
+
+- A sheet will appear displaying the note's details, including a toggle that displays whether the note is **Public** or **Draft**.
+
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/8cd223b5-7d76-4188-b229-8726b576438f"></p>
 
 ## Syncing notes to desktop with orb CLI
 
@@ -33,11 +41,11 @@ This approach takes a bit of setup and requires some software development experi
 - Navigate to Settings
 - Navigate to Gateway & copy your Gateway URL
 
-<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b8682b6e-0b5a-4926-b500-85cc70d4f52a">
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b8682b6e-0b5a-4926-b500-85cc70d4f52a"></p>
 
 - Navigate to Settings -> Sphere and copy your `DID`
 
-<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b84cecfd-1095-4513-80a7-12703708b03c">
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b84cecfd-1095-4513-80a7-12703708b03c"></p>
 
 - Within Settings -> Sphere navigate to Authorization
 
@@ -73,11 +81,11 @@ Type or paste the code here and press enter:
 
 Copy the local key's DID from above and paste it into the `DID` field of the Authorization form on iOS, supply a name for the authorization.
 
-<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/2fbff349-9734-45cc-9349-df99aa0dd5e5">
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/2fbff349-9734-45cc-9349-df99aa0dd5e5"></p>
 
 Submit the form and you will receive an `authorization` which you can copy / share.
 
-<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b5713e6d-8caf-4b4a-94e3-65aefa66856b">
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/5009316/b5713e6d-8caf-4b4a-94e3-65aefa66856b"></p>
 
 Back on your computer, paste this authorization into the (still waiting) orb command.
 
