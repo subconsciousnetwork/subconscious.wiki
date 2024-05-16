@@ -25,15 +25,39 @@
 
 <p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/2ecf4f0c-6e04-45c8-8a0e-b88b3a45fb1d"></p>
 
-- A sheet will appear displaying the note's details, including a toggle that displays whether the note is **Public** or **Draft**.
+- A sheet will appear displaying the note's details
+  - Look for the toggle at the top that displays whether a note is **Public** or **Draft**
 
 <p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/8cd223b5-7d76-4188-b229-8726b576438f"></p>
+
+- Tap the toggle and select **Draft**
+  - If the note is already a draft, skip to step 3.
+
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/06a04eeb-5ddd-491c-b512-4077a91c6cd1"></p>
+
+- Repeat this step for each note you want to export
+
+### 3. Access notes in Files app
+
+- In the the iOS **Files app**, tap **On My iPhone**
+
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/274d1eee-afd8-40bb-a83e-ff57de77cfca"></p>
+
+- Inside, you'll see a folder called **Subconscious**
+
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/cc23cc42-77d9-4775-a15f-2bee25b3b180"></p>
+
+- Tap the **Subconscious folder** to see all of your plain text notes
+
+<p><img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/9e095fde-1710-49db-a09f-9b228502dabf"></p>
+
+- Tap the `(...)` icon to select files, move them, copy them, or export them anywhere you like.
 
 ## Syncing notes to desktop with orb CLI
 
 **Difficulty level**: Advanced
 
-This approach takes a bit of setup and requires some software development experience, it but allows for two-way syncing between the app and your laptop.
+This approach takes a bit of setup, and requires some software development experience, but it allows for full two-way syncing between the app and your laptop.
 
 ### 1. Copy your sphere info on iOS
 
