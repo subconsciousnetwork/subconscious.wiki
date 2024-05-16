@@ -2,11 +2,28 @@
 
 **Difficulty level**: Beginner
 
-This approach takes your notes off of the Noosphere protocol and saves a copy to your local iOS file system instead. From there, you can copy your notes by syncing them, or by moving them to iCloud drive with the files app.
+- Notes in Subconscious can either be **Public** (on the Noosphere network), or **Drafts** (saved on the local file system).
+- By converting your notes to drafts, you can access them on the local file system.
+- From there, you can copy/export all of your notes using the iOS Files app.
+
+### 1. Find public notes
+
+A small indicator appears next to notes:
+
+- Public notes have a circular network icon
+- Draft notes have an empty circle icon
+
+### 2. Convert public note to a local draft
+
+Open the note you want to export. At the top of the note, you'll see a toolbar with the note's address. Tap the toolbar, and a sheet will appear.
+
+<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/2ecf4f0c-6e04-45c8-8a0e-b88b3a45fb1d">
+
+<img width="480" src="https://github.com/subconsciousnetwork/subconscious/assets/58421/8cd223b5-7d76-4188-b229-8726b576438f">
 
 ## Syncing notes to desktop with orb CLI
 
-**Difficulty level**: Developer
+**Difficulty level**: Advanced
 
 This approach takes a bit of setup and requires some software development experience, it but allows for two-way syncing between the app and your laptop.
 
