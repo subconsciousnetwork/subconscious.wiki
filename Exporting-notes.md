@@ -37,7 +37,7 @@
 
 - Repeat this step for each note you want to export
 
-### 3. Access notes in Files app
+### 3. Export drafts via Files app
 
 - In the the iOS **Files app**, tap **On My iPhone**
 
